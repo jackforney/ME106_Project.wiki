@@ -5,7 +5,7 @@ The project will require a custom-built table with motors capable of controlled 
 ![](https://github.com/jackforney/ME106_Project/blob/master/Block%20Diagram.jpg)
 
 ### Project Tracking
- The following is a list of tasks that must be completed in order to complete the balancing table mechatronics project. Task difficulties have been assigned in place of due dates. In order to stay on track, we must average a work velocity of 6-7 difficulty points per week. We will be tracking out progress using a ScrumBoard at https://trello.com/b/01HQqz2q in the place of a Gannt chart. 
+ The following is a list of tasks that must be completed in order to complete the balancing table mechatronics project. Task difficulties have been assigned in place of due dates. In order to stay on track, we must average a work velocity of 6-7 difficulty points per week. We will be tracking our progress using a ScrumBoard at https://trello.com/b/01HQqz2q in the place of a Gannt chart. 
 
 
 
